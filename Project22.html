@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Afterclassproject22</title>
+    </head>
+    <body onload="showTime()"> 
+        <div id="Calendar"></div>
+        
+        <script>
+        function showTime(){
+                var date = new Date();
+                var y = date.getFullYear();
+                var m = date.getMonth() + 1;
+                var d = date.getDate();
+                var day = date.getDay();
+                var dayname = "";
+
+                if(day == 0){
+                    dayname = "Sunday";
+                }
+                else if(day == 1){
+                    dayname = "Monday"; 
+                }
+                else if(day == 2){
+                    dayname = "Tuesday"; 
+                }
+                else if(day == 3){
+                    dayname = "Wednesday"; 
+                }
+                else if(day == 4){
+                    dayname = "Thursday"; 
+                }
+                else if(day == 5){
+                    dayname = "Friday"; 
+                }
+                else if(day == 6){ 
+                    dayname = "Saturday"; 
+                }
+                
+                var Calendar = "Date: " + d + "/" + m + "/" + y + " | Day: " + dayname;
+                document.getElementById("Calendar").innerText = Calendar;
+         }
+        </script>
+    </body>
+</html>
